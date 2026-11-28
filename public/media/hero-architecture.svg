@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E2B24"/>
+      <stop offset="48%" stop-color="#2E3F35"/>
+      <stop offset="78%" stop-color="#4A453B"/>
+      <stop offset="100%" stop-color="#2A241E"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="56%" cy="54%" r="48%">
+      <stop offset="0%" stop-color="#D7B78A" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#AB8955" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#26372F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="timber" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3E2D22"/>
+      <stop offset="50%" stop-color="#584030"/>
+      <stop offset="100%" stop-color="#2E221A"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8BEAD"/>
+      <stop offset="100%" stop-color="#8B7F6E"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B352D"/>
+      <stop offset="100%" stop-color="#1B1916"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.06"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <!-- Distant Zabarwan mountain ridge through architectural clerestory -->
+  <path d="M0 540 L210 445 L420 490 L690 390 L980 460 L1270 375 L1600 465 L1600 900 L0 900 Z" fill="#23312A" opacity="0.88"/>
+  <path d="M0 580 L300 505 L610 545 L910 475 L1250 530 L1600 490 L1600 900 L0 900 Z" fill="#1B2620" opacity="0.92"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <!-- Architectural timber slat ceiling & cedar mezzanine -->
+  <rect x="0" y="0" width="1600" height="190" fill="#231D18" opacity="0.92"/>
+  <g stroke="#5C4432" stroke-width="2" opacity="0.45">
+    <line x1="0" y1="28" x2="1600" y2="28"/><line x1="0" y1="54" x2="1600" y2="54"/>
+    <line x1="0" y1="80" x2="1600" y2="80"/><line x1="0" y1="106" x2="1600" y2="106"/>
+    <line x1="0" y1="132" x2="1600" y2="132"/><line x1="0" y1="158" x2="1600" y2="158"/>
+  </g>
+  <!-- Sculptural limestone column & walnut architectural framing -->
+  <rect x="520" y="185" width="185" height="515" fill="url(#stone)" opacity="0.88"/>
+  <rect x="520" y="185" width="28" height="515" fill="#EDE6D8" opacity="0.3"/>
+  <rect x="675" y="185" width="30" height="515" fill="#2A241E" opacity="0.38"/>
+  <!-- Left & right vertical deodar wood screens (Khatamband-inspired rhythm) -->
+  <g fill="url(#timber)" opacity="0.85">
+    <rect x="80" y="190" width="18" height="500"/><rect x="120" y="190" width="18" height="500"/>
+    <rect x="160" y="190" width="18" height="500"/><rect x="200" y="190" width="18" height="500"/>
+    <rect x="1380" y="190" width="18" height="500"/><rect x="1420" y="190" width="18" height="500"/>
+    <rect x="1460" y="190" width="18" height="500"/><rect x="1500" y="190" width="18" height="500"/>
+  </g>
+  <!-- Warm architectural lounge seating plinth -->
+  <rect x="0" y="670" width="1600" height="230" fill="url(#floor)"/>
+  <rect x="180" y="615" width="910" height="75" rx="4" fill="#9E9281" opacity="0.82"/>
+  <rect x="210" y="575" width="240" height="52" rx="6" fill="#C7BEB0" opacity="0.85"/>
+  <rect x="470" y="575" width="240" height="52" rx="6" fill="#B9AE9D" opacity="0.85"/>
+  <rect x="730" y="575" width="280" height="52" rx="6" fill="#C2B8A8" opacity="0.82"/>
+  <!-- Subtle warm brass lantern pools -->
+  <circle cx="940" cy="430" r="95" fill="#D4AE74" opacity="0.18"/>
+  <circle cx="340" cy="460" r="110" fill="#D4AE74" opacity="0.14"/>
+  <!-- Soft architectural shadow vignette -->
+  <rect width="1600" height="900" fill="url(#floor)" opacity="0.22"/>
+  <rect width="1600" height="900" filter="url(#grain)"/>
+</svg>

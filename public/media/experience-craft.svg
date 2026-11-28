@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="cedar" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#583E2C"/>
+      <stop offset="50%" stop-color="#3E2B1E"/>
+      <stop offset="100%" stop-color="#291D14"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#cedar)"/>
+  <!-- Khatamband architectural timber lattice study -->
+  <g stroke="#AB8955" stroke-width="1.5" fill="none" opacity="0.52">
+    <polygon points="600,110 860,260 860,560 600,710 340,560 340,260"/>
+    <polygon points="600,175 800,290 800,530 600,645 400,530 400,290"/>
+    <polygon points="600,245 740,325 740,495 600,575 460,495 460,325"/>
+    <line x1="600" y1="110" x2="600" y2="710"/>
+    <line x1="340" y1="260" x2="860" y2="560"/>
+    <line x1="860" y1="260" x2="340" y2="560"/>
+    <circle cx="600" cy="410" r="95" stroke="#EEE8DC" opacity="0.45"/>
+  </g>
+</svg>

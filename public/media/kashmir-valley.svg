@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="valley" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#394B42"/>
+      <stop offset="50%" stop-color="#768074"/>
+      <stop offset="76%" stop-color="#C9BDA7"/>
+      <stop offset="100%" stop-color="#293B32"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#valley)"/>
+  <path d="M0 540 L210 385 L440 460 L680 330 L960 430 L1200 355 L1200 900 L0 900 Z" fill="#2D4037" opacity="0.82"/>
+  <path d="M0 640 Q320 565 620 625 T1200 600 L1200 900 L0 900 Z" fill="#1F2E27"/>
+  <!-- Chinar tree golden-saffron silhouette -->
+  <g fill="#AB8955" opacity="0.72">
+    <circle cx="910" cy="545" r="78"/><circle cx="855" cy="575" r="56"/><circle cx="965" cy="580" r="58"/>
+  </g>
+  <rect x="903" y="615" width="14" height="125" fill="#3E2B1E"/>
+</svg>

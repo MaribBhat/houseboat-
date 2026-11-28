@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="courtyard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E7DFD1"/>
+      <stop offset="55%" stop-color="#D7CCBA"/>
+      <stop offset="100%" stop-color="#B9AC97"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#courtyard)"/>
+  <!-- Three arched colonnades in warm travertine & walnut -->
+  <path d="M110 720 L110 300 A135 135 0 0 1 380 300 L380 720 Z" fill="#293B32"/>
+  <path d="M465 720 L465 300 A135 135 0 0 1 735 300 L735 720 Z" fill="#26372F"/>
+  <path d="M820 720 L820 300 A135 135 0 0 1 1090 300 L1090 720 Z" fill="#293B32"/>
+  <!-- Courtyard water basin reflection -->
+  <rect x="0" y="720" width="1200" height="180" fill="#8E8473"/>
+  <rect x="240" y="758" width="720" height="86" fill="#293B32" opacity="0.72"/>
+  <!-- Warm sunlight diagonal -->
+  <polygon points="0,0 640,0 1200,900 560,900" fill="#F7F5F0" opacity="0.16"/>
+</svg>

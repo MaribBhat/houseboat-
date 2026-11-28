@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="dawn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#273A32"/>
+      <stop offset="45%" stop-color="#5B6B62"/>
+      <stop offset="68%" stop-color="#D5C4A7"/>
+      <stop offset="100%" stop-color="#293B32"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#dawn)"/>
+  <!-- Mist & Zabarwan peaks -->
+  <path d="M0 470 L180 340 L370 405 L610 295 L860 390 L1060 325 L1200 385 L1200 560 L0 560 Z" fill="#32463D" opacity="0.72"/>
+  <path d="M0 520 L250 430 L490 475 L760 400 L1020 465 L1200 425 L1200 580 L0 580 Z" fill="#23332C" opacity="0.88"/>
+  <!-- Still Dal Lake water & reflections -->
+  <rect x="0" y="555" width="1200" height="345" fill="#24352E" opacity="0.88"/>
+  <g stroke="#EEE8DC" stroke-width="1" opacity="0.22">
+    <line x1="120" y1="610" x2="540" y2="610"/><line x1="650" y1="645" x2="1080" y2="645"/>
+    <line x1="220" y1="700" x2="880" y2="700"/><line x1="100" y1="760" x2="620" y2="760"/>
+  </g>
+  <!-- Minimal Shikara silhouette -->
+  <path d="M360 665 Q560 705 790 658 L755 690 Q560 720 395 690 Z" fill="#161E1A"/>
+  <path d="M485 662 L495 605 L645 605 L655 660" fill="none" stroke="#AB8955" stroke-width="3"/>
+  <path d="M482 608 Q570 586 658 608" fill="#AB8955" opacity="0.78"/>
+</svg>

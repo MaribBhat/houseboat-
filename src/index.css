@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* THE Bombay Group of House Boat Design System */
+  --color-primary: #123F38;    /* Deep lake green */
+  --color-secondary: #172B3A;  /* Midnight blue */
+  --color-accent: #B79A65;     /* Muted antique gold */
+  --color-ivory: #F7F3EC;      /* Warm ivory */
+  --color-surface: #EDE6DA;    /* Soft cream */
+  --color-charcoal: #252724;   /* Deep charcoal text */
+  --color-muted: #77746C;      /* Muted secondary text */
+
+  /* Backwards-compatible aliases for existing components */
+  --color-forest: #123F38;
+  --color-pine: #172B3A;
+  --color-parchment: #EDE6DA;
+  --color-walnut: #8A6448;
+  --color-saffron: #B79A65;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #F7F3EC;
+    color: #252724;
+  }
+
+  body {
+    background-color: #F7F3EC;
+    color: #252724;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  .admin-shell h1,
+  .admin-shell h2,
+  .admin-shell h3 {
+    font-family: var(--font-sans);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #B79A65;
+    outline-offset: 2px;
+  }
+}
+
+/* Editorial drop cap */
+.editorial-dropcap::first-letter {
+  font-family: var(--font-serif);
+  font-size: 3.75rem;
+  line-height: 0.85;
+  float: left;
+  padding-right: 0.75rem;
+  padding-top: 0.25rem;
+  color: #123F38;
+  font-weight: 400;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

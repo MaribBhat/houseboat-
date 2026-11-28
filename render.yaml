@@ -1,0 +1,42 @@
+# Render Blueprint for New Bombay Heritage Group Of HouseBoats (Ghat No. 9, Dal Lake)
+# Note: Persistent Disks on Render require the Starter plan ($7/mo). For a $0 Free demo preview,
+# deploy as a Docker Web Service without an attached disk (SQLite will auto-seed on boot).
+services:
+  - type: web
+    name: new-bombay-heritage-houseboats
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: starter
+    region: singapore
+    healthCheckPath: /api/health
+    disk:
+      name: houseboat-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3000
+      - key: HOTEL_DB_PATH
+        value: /var/data/kashmir_hotel.db
+      - key: HOTEL_UPLOADS_DIR
+        value: /var/data/uploads
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: ADMIN_BOOTSTRAP_TOKEN
+        generateValue: true
+      - key: APP_URL
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: RAZORPAY_KEY_ID
+        sync: false
+      - key: RAZORPAY_KEY_SECRET
+        sync: false
+      - key: RAZORPAY_WEBHOOK_SECRET
+        sync: false
+      - key: RESEND_API_KEY
+        sync: false
+      - key: EMAIL_FROM
+        sync: false

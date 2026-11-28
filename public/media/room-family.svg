@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="plaster" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ECE5D8"/>
+      <stop offset="100%" stop-color="#CFC3AF"/>
+    </linearGradient>
+    <linearGradient id="pinepanel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#293B32"/>
+      <stop offset="100%" stop-color="#1D2B24"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#plaster)"/>
+  <rect x="0" y="620" width="1200" height="280" fill="#77553E" opacity="0.88"/>
+  <rect x="75" y="130" width="420" height="490" fill="url(#pinepanel)"/>
+  <rect x="545" y="130" width="580" height="490" fill="#DFD6C7"/>
+  <!-- Double bed + sitting alcove -->
+  <rect x="120" y="455" width="330" height="190" rx="6" fill="#F7F5F0"/>
+  <rect x="120" y="555" width="330" height="90" fill="#AB8955" opacity="0.82"/>
+  <rect x="610" y="475" width="445" height="170" rx="6" fill="#F7F5F0"/>
+  <rect x="610" y="560" width="445" height="85" fill="#293B32" opacity="0.9"/>
+  <!-- Framed botanical art -->
+  <rect x="720" y="210" width="220" height="185" fill="#F7F5F0" stroke="#77553E" stroke-width="6"/>
+  <path d="M830 370 Q830 290 790 255 M830 330 Q865 295 885 265 M830 300 Q815 265 835 235" stroke="#293B32" stroke-width="3" fill="none"/>
+</svg>

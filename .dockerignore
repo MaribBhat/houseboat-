@@ -1,0 +1,14 @@
+node_modules
+dist
+data
+uploads
+.env
+.env.*
+!.env.example
+.git
+.gitignore
+.aistudio
+*.log
+coverage
+scripts/download_mmt_photos.mjs
+scripts/migrate_to_makemytrip.mjs

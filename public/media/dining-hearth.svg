@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="hearth" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3A2C22"/>
+      <stop offset="55%" stop-color="#271E17"/>
+      <stop offset="100%" stop-color="#191410"/>
+    </linearGradient>
+    <radialGradient id="amber" cx="50%" cy="48%" r="45%">
+      <stop offset="0%" stop-color="#E2B875" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#3A2C22" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#hearth)"/>
+  <rect width="1200" height="900" fill="url(#amber)"/>
+  <!-- Architectural limestone table -->
+  <ellipse cx="600" cy="650" rx="460" ry="155" fill="#DDD3C2"/>
+  <ellipse cx="600" cy="642" rx="442" ry="140" fill="#EDE6D9"/>
+  <!-- Copper Samovar & ceramic vessels -->
+  <path d="M555 415 L645 415 L665 555 Q600 590 535 555 Z" fill="#AB8955"/>
+  <ellipse cx="600" cy="415" rx="45" ry="14" fill="#D5B47E"/>
+  <rect x="576" y="368" width="48" height="44" rx="8" fill="#927040"/>
+  <!-- Tea bowls -->
+  <ellipse cx="420" cy="620" rx="54" ry="22" fill="#293B32"/>
+  <ellipse cx="420" cy="614" rx="44" ry="15" fill="#C49A5A"/>
+  <ellipse cx="775" cy="635" rx="58" ry="24" fill="#293B32"/>
+  <ellipse cx="775" cy="628" rx="46" ry="16" fill="#C49A5A"/>
+  <!-- Subtle arched stone niche behind -->
+  <path d="M360 520 L360 220 A240 200 0 0 1 840 220 L840 520" fill="none" stroke="#AB8955" stroke-width="1.5" opacity="0.32"/>
+</svg>

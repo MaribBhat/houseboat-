@@ -1,0 +1,6 @@
+{
+  "name": "Kashmir Hotel — Hospitality Website & Property Management Platform",
+  "description": "A contemporary Kashmiri boutique hospitality website, custom direct-booking reservation engine, and full hotel property management platform for Srinagar, Jammu and Kashmir.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
