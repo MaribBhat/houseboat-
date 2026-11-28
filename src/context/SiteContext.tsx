@@ -57,7 +57,7 @@ const FALLBACK_SETTINGS: HotelSettings = {
   longitude: 74.8367,
   phone: '+91 94190 63612',
   email: 'book@youngbombayhouseboats.com',
-  whatsapp: '+919419063612',
+  whatsapp: '+919796111914',
   check_in_time: '12:00',
   check_out_time: '12:00',
   currency: 'INR',

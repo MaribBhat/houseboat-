@@ -12,7 +12,7 @@ export function Footer() {
   const [subError, setSubError] = useState<string | null>(null);
   const [submitting, setSubmitting] = useState(false);
 
-  const rawPhone = s?.whatsapp || s?.phone || '+91 94190 63612';
+  const rawPhone = s?.whatsapp || s?.phone || '+919796111914';
   const cleanPhone = rawPhone.replace(/[^\d]/g, '');
   const targetPhone = cleanPhone.startsWith('91') ? cleanPhone : `91${cleanPhone.replace(/^0+/, '')}`;
   const whatsappUrl = `https://wa.me/${targetPhone}?text=${encodeURIComponent(
@@ -69,7 +69,7 @@ export function Footer() {
               <p className="flex items-center gap-2.5">
                 <MessageCircle className="w-4 h-4 text-[#25D366] shrink-0" />
                 <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="hover:text-[#B79A65] transition-colors">
-                  WhatsApp Direct Enquiry ({s?.phone || '+91 94190 63612'})
+                  WhatsApp Direct Enquiry ({s?.whatsapp || '+919796111914'})
                 </a>
               </p>
               <p className="flex items-center gap-2.5">

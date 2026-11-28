@@ -19,7 +19,7 @@ export function WhatsAppButton({
   const { data } = useSite();
   const s = data?.settings;
 
-  const rawPhone = s?.whatsapp || s?.phone || '+91 94190 63612';
+  const rawPhone = s?.whatsapp || s?.phone || '+919796111914';
   const cleanPhone = rawPhone.replace(/[^\d]/g, '');
   const targetPhone = cleanPhone.startsWith('91') ? cleanPhone : `91${cleanPhone.replace(/^0+/, '')}`;
 
